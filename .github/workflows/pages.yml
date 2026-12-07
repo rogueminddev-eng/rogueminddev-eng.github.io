@@ -21,6 +21,8 @@ jobs:
       - uses: actions/configure-pages@v5
       - name: Extract compiled website
         run: unzip -q site.zip -d _site
+      - name: Add Rev Engine Simulator
+        run: if [ -d rev-engine-sim ]; then cp -r rev-engine-sim _site/; fi
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
