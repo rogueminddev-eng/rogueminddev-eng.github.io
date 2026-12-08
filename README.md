@@ -12,8 +12,5 @@ The footer shows an approximate site-visit counter powered by Hits. Repeat visit
 
 ## Rev Engine Simulator
 
-`rev-engine-sim/index.html` is the compiled Rev Engine Simulator (a single self-contained file), published at
-https://rogueminddev-eng.github.io/rev-engine-sim/. Its source code is not in this repository.
-
-Engine, start and shut-off sounds are recordings from freesound.org. Most are CC0; three require credit (CC BY), and
-every recording's title, author and licence is shown in the app under Help → Sound credits.
+The simulator has its own site now: https://rogueminddev-eng.github.io/rev-engine-sim-app/.
+`rev-engine-sim/index.html` only forwards old links there.
