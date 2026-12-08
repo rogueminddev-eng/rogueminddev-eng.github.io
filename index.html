@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>rogueminddev — projects</title>
+<meta name="description" content="Projects by rogueminddev: NexDex device research for India, Rev Engine Sim, and FlipIt offline file converter.">
+<link rel="canonical" href="https://rogueminddev-eng.github.io/">
+<meta name="theme-color" content="#0b0b12">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0b12'/%3E%3Cpath d='M9 9h6v6H9zM17 9h6v6h-6zM9 17h6v6H9zM17 17h6v6h-6z' fill='%23a5b4fc'/%3E%3C/svg%3E">
+<style>
+  :root { color-scheme: dark; --bg:#0b0b12; --card:#14141d; --line:#262633; --text:#ececf3; --dim:#9a9aab; }
+  * { box-sizing: border-box; }
+  body { margin:0; min-height:100vh; background:var(--bg); color:var(--text); font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; display:flex; flex-direction:column; }
+  main { width:min(960px,100% - 40px); margin:0 auto; padding:72px 0 40px; flex:1; }
+  .eyebrow { font:600 12px/1 ui-monospace,SFMono-Regular,Menlo,monospace; letter-spacing:.16em; text-transform:uppercase; color:var(--dim); }
+  h1 { font-size:clamp(34px,6vw,54px); line-height:1.05; margin:14px 0 12px; letter-spacing:-.02em; }
+  .lead { color:var(--dim); max-width:56ch; margin:0 0 44px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; }
+  .card { position:relative; display:flex; flex-direction:column; gap:10px; padding:24px; border:1px solid var(--line); border-radius:16px; background:var(--card); color:inherit; text-decoration:none; transition:border-color .2s, transform .2s; }
+  a.card:hover, a.card:focus-visible { border-color:var(--c); transform:translateY(-2px); outline:none; }
+  .card::before { content:""; width:40px; height:4px; border-radius:2px; background:var(--c); }
+  .card h2 { margin:6px 0 0; font-size:22px; }
+  .card p { margin:0; color:var(--dim); font-size:15px; flex:1; }
+  .go { font-weight:600; color:var(--c); font-size:15px; }
+  .soon { opacity:.7; }
+  .soon .go { color:var(--dim); }
+  footer { width:min(960px,100% - 40px); margin:0 auto; padding:24px 0 32px; border-top:1px solid var(--line); color:var(--dim); font-size:13px; }
+  @media (prefers-reduced-motion: reduce) { .card { transition:none; } a.card:hover { transform:none; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="eyebrow">rogueminddev</div>
+  <h1>Projects</h1>
+  <p class="lead">Things I build and run. Each project has its own site.</p>
+  <div class="grid">
+    <a class="card" style="--c:#a78bfa" href="/nexdex/">
+      <h2>NexDex</h2>
+      <p>Compare phones, laptops and tablets sold in India, with checked specifications and source-linked price history.</p>
+      <span class="go">Open NexDex →</span>
+    </a>
+    <a class="card" style="--c:#f43f5e" href="/rev-engine-sim-app/">
+      <h2>Rev Engine Sim</h2>
+      <p>Start, rev and drive Indian cars and bikes: clutch, gears, sound and road challenges, right in the browser.</p>
+      <span class="go">Open the simulator →</span>
+    </a>
+    <a class="card" style="--c:#22d3ee" href="/flipit-website/">
+      <h2>FlipIt</h2>
+      <p>Convert documents, images and audio offline on Windows and Android. No account, no uploads.</p>
+      <span class="go">Get FlipIt →</span>
+    </a>
+    <div class="card soon" style="--c:#14b8a6">
+      <h2>Vouch</h2>
+      <p>Connecting brands, franchise seekers and shop owners.</p>
+      <span class="go">Coming soon</span>
+    </div>
+  </div>
+</main>
+<footer>© rogueminddev</footer>
+</body>
+</html>

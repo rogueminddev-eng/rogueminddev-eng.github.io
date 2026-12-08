@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /nexdex/wishlist
+Disallow: /nexdex/search
+Sitemap: https://rogueminddev-eng.github.io/nexdex/sitemap.xml

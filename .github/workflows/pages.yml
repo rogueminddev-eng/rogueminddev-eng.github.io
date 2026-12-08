@@ -1,4 +1,4 @@
-name: Publish NexDex
+name: Publish home page
 on:
   push:
     branches: [main]
@@ -19,10 +19,11 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - uses: actions/configure-pages@v5
-      - name: Extract compiled website
-        run: unzip -q site.zip -d _site
-      - name: Add Rev Engine Simulator
-        run: if [ -d rev-engine-sim ]; then cp -r rev-engine-sim _site/; fi
+      - name: Collect site files
+        run: |
+          mkdir _site
+          cp index.html 404.html robots.txt _site/
+          cp -r rev-engine-sim _site/
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
