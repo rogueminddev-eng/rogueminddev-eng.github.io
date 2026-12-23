@@ -6,7 +6,7 @@ The home page at https://rogueminddev-eng.github.io/. It lists each project, and
 |---|---|---|
 | NexDex | https://rogueminddev-eng.github.io/nexdex/ | `nexdex` |
 | Rev Engine Sim | https://rogueminddev-eng.github.io/rev-engine-sim-app/ | `rev-engine-sim-app` (page), `rev-engine-sim` (private source) |
-| Indian classics in 3D | https://rogueminddev-eng.github.io/indian-classics/ | `indian-classics` |
+| Indian Vehicles in 3D | https://rogueminddev-eng.github.io/indian-classics/ | `indian-classics` |
 | Intelligence, Explained | https://rogueminddev-eng.github.io/intelligence-explained/ | `intelligence-explained` |
 | FlipIt | https://rogueminddev-eng.github.io/flipit-website/ | `flipit-website` |
 
